@@ -1,0 +1,1 @@
+// use switch for different cases
